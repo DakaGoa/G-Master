@@ -78,3 +78,10 @@ build\GMasterTest_artefacts\Release\GMasterTest.exe
 - The PEAK readout is the output sample peak after 4× oversampled limiting. It is not a certified true-peak (dBTP) meter.
 - The Kick/Bass Check expects a four-on-the-floor kick, from roughly 100 to 166 BPM.
 - Tested on Windows 11 with the offline self-test and a VST3 host loader. Built with JUCE 9.0.2.
+
+## License
+
+G-Master is free and open-source software, licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
+You may use, study, change and share it. If you distribute it, or a modified version, you must do so under the same license and make the source code available.
+
+G-Master is built with [JUCE](https://juce.com), used under JUCE's AGPLv3 license option.
